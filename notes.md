@@ -20,7 +20,7 @@ When sources conflict, the engine automatically defers to the proposed value sup
 The development of this deterministic core was accelerated using **GitHub Copilot**. The AI agent was responsible for:
 - Documenting the architecture and implementation in `notes.md`.
 - Creating and structuring synthetic data.
-- Accelerating the overall coding effort, including adapting the parsers to handle PDF-compliant HTML markup for portal data.
+- Accelerating the overall coding effort.
 - Writing README.md file
 
 ## 4. Future improvements
