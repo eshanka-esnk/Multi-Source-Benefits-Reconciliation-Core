@@ -1,0 +1,40 @@
+[
+  {
+    "edi": {
+      "coverage_active": null,
+      "copay": null,
+      "deductible_remaining": null,
+      "visit_limit": null,
+      "prior_auth_required": null
+    },
+    "portal": "<div class=elig>\n</div>",
+    "transcript": ""
+  },
+  {
+    "edi": {
+      "coverage_active": "Pending",
+      "copay": "TBD",
+      "deductible_remaining": "Unknown",
+      "visit_limit": "None specified",
+      "prior_auth_required": "N/A"
+    },
+    "portal": "<div class=elig>\n <span>Status:</span> Unknown\n <span>Copay:</span> TBD\n</div>",
+    "transcript": "We could not verify anything on the call."
+  },
+  {
+    "edi": {},
+    "portal": "<div class=elig>\n</div>",
+    "transcript": "The system crashed before we could get the benefits."
+  },
+  {
+    "edi": {
+      "coverage_active": "Invalid",
+      "copay": "",
+      "deductible_remaining": "",
+      "visit_limit": "",
+      "prior_auth_required": ""
+    },
+    "portal": "<div class=elig><span>Error:</span> Maintenance</div>",
+    "transcript": "Hello, I am calling to check benefits but the line is disconnected."
+  }
+]

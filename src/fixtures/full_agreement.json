@@ -1,0 +1,46 @@
+[
+  {
+    "edi": {
+      "coverage_active": "Y",
+      "copay": "$25",
+      "deductible_remaining": "300.00",
+      "visit_limit": "10",
+      "prior_auth_required": "N"
+    },
+    "portal": "<div class=elig>\n <span>Status:</span> Active\n <span>Copay:</span> $25\n <span>Deductible left:</span> $300\n <span>Visit limit:</span> 10\n <span>Auth required:</span> No\n</div>",
+    "transcript": "Coverage is active. Copay is twenty five dollars. Deductible remaining is 300 dollars. You have a limit of 10 visits. Prior authorization is not required."
+  },
+  {
+    "edi": {
+      "coverage_active": "1",
+      "copay": "$15",
+      "deductible_remaining": "0.00",
+      "visit_limit": "5",
+      "prior_auth_required": "Y"
+    },
+    "portal": "<div class=elig>\n <span>Status:</span> Active\n <span>Copay:</span> $15\n <span>Deductible left:</span> $0\n <span>Visit limit:</span> 5\n <span>Auth required:</span> Yes\n</div>",
+    "transcript": "Yes, coverage is active. Copay is 15 dollars. Deductible is 0. Limit is 5 visits. Prior auth is definitely required."
+  },
+  {
+    "edi": {
+      "coverage_active": "N",
+      "copay": null,
+      "deductible_remaining": null,
+      "visit_limit": null,
+      "prior_auth_required": null
+    },
+    "portal": "<div class=elig>\n <span>Status:</span> Inactive\n</div>",
+    "transcript": "I am sorry, but your coverage is currently inactive."
+  },
+  {
+    "edi": {
+      "coverage_active": "true",
+      "copay": "$50",
+      "deductible_remaining": "1500.50",
+      "visit_limit": null,
+      "prior_auth_required": "N"
+    },
+    "portal": "<div class=elig>\n <span>Status:</span> Active\n <span>Copay:</span> $50\n <span>Deductible left:</span> $1500.50\n <span>Auth required:</span> No\n</div>",
+    "transcript": "Coverage is active. You have a 50 dollar copay, and a 1500 dollar and 50 cents deductible remaining. No prior auth needed. I do not see any visit limits."
+  }
+]
